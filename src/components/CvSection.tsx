@@ -12,7 +12,7 @@ export default function CvSection({ onCv }: CvSectionProps) {
 
   return (
     <section id="cv" className="relative mx-auto max-w-7xl scroll-mt-24 px-6 pb-24 md:pb-36">
-      <div className="rounded-[40px] bg-[linear-gradient(150deg,#ede7fc33_0%,#ffffff00_60%)] p-1">
+      <div className="rounded-[40px] bg-[linear-gradient(150deg,#e9e2d655_0%,#ffffff00_60%)] p-1">
         <div className="grid grid-cols-1 gap-12 p-2 md:p-6 lg:grid-cols-12 lg:gap-10">
           {/* sticky intro */}
           <div className="lg:col-span-4">

@@ -62,7 +62,7 @@ export default function Nav({ onCv }: NavProps) {
         >
           {/* logo */}
           <a href="#home" className="group flex items-center text-ink" aria-label="Andrea Alberici">
-            <Logo className="h-9 w-auto transition-transform duration-500 group-hover:scale-110 group-hover:text-violet" />
+            <Logo className="h-9 w-auto transition-transform duration-500 group-hover:scale-110" />
           </a>
 
           {/* desktop links */}

@@ -26,7 +26,7 @@ export function Reveal({ children, delay = 0, y = 28, className, once = true }: 
 
 export function Kicker({ children, accent = "bg-violet" }: { children: ReactNode; accent?: string }) {
   return (
-    <span className="inline-flex items-center gap-2.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-ink-soft">
+    <span className="inline-flex items-center gap-2.5 font-mono text-[12px] font-medium uppercase tracking-[0.16em] text-ink-soft">
       <span className={`h-2 w-2 rounded-[3px] ${accent}`} />
       {children}
     </span>
