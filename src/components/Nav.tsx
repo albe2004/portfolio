@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Download, Menu, X } from "lucide-react";
 import { EASE, useLang } from "@/lib/lang";
+import Logo from "@/components/Logo";
 
 interface NavProps {
   onCv: () => void;
@@ -60,9 +61,8 @@ export default function Nav({ onCv }: NavProps) {
           }`}
         >
           {/* logo */}
-          <a href="#home" className="group flex items-baseline gap-1" aria-label="Andrea Alberici">
-            <span className="text-lg font-extrabold tracking-tight text-ink">AA</span>
-            <span className="inline-block h-2 w-2 rounded-full bg-violet transition-transform duration-500 group-hover:scale-150" />
+          <a href="#home" className="group flex items-center text-ink" aria-label="Andrea Alberici">
+            <Logo className="h-9 w-auto transition-transform duration-500 group-hover:scale-110 group-hover:text-violet" />
           </a>
 
           {/* desktop links */}
@@ -145,8 +145,8 @@ export default function Nav({ onCv }: NavProps) {
             className="fixed inset-0 z-[70] flex flex-col bg-paper/95 backdrop-blur-2xl md:hidden"
           >
             <div className="flex items-center justify-between px-6 pt-7">
-              <span className="text-lg font-extrabold tracking-tight">
-                AA<span className="text-violet">.</span>
+              <span className="text-ink">
+                <Logo className="h-8 w-auto" />
               </span>
               <button
                 onClick={() => setOpen(false)}
