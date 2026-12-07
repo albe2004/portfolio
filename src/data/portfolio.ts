@@ -38,7 +38,7 @@ export const t = {
         { value: "07", label: "collaborazioni" },
         { value: "02", label: "lingue parlate" },
       ],
-      cardTag: "design × ricerca × codice",
+      cardTag: "Dall'idea alla forma",
     },
     marquee: [
       "UX DESIGN",
@@ -135,7 +135,7 @@ export const t = {
         { value: "07", label: "collaborations" },
         { value: "02", label: "languages spoken" },
       ],
-      cardTag: "design × research × code",
+      cardTag: "From idea to form",
     },
     marquee: [
       "UX DESIGN",
@@ -252,23 +252,38 @@ export const projects: Project[] = [
     cat: "brand",
     img: "img/p-barilla.png",
     file: "downloads/barilla-rebrand-visual-identity-ux.pdf",
-    tint: "#4368f2",
+    tint: "#3a3631",
     title: { it: "Barilla Rebrand — Visual Identity & UX", en: "Barilla Rebrand — Visual Identity & UX" },
     desc: {
       it: "Rebrand di Barilla e redesign dell'esperienza del sito: discovery, wireframe, prototipo interattivo e test di usabilità per validare le scelte.",
       en: "Rebranded Barilla and redesigned the website experience: discovery, wireframes, interactive prototype, and usability testing to validate choices.",
     },
   },
+  /* SINEFORMA: tolto temporaneamente (in revisione). Per riaggiungerlo togli
+     questo commento; copertina e PDF restano in img/ e downloads/.
+    {
+      slug: "sineforma-rebranding",
+      cat: "brand",
+      img: "img/p-sineforma.jpg",
+      file: "downloads/sineforma-rebranding.pdf",
+      tint: "#1d3a9c",
+      title: { it: "Sineforma — Rebranding", en: "Sineforma — Rebranding" },
+      desc: {
+        it: "Proposta di rebranding per Sineforma, associazione che organizza eventi artistici. Il logo nasce dal nome: \"sine\" è solo contorno, \"forma\" è pieno. Ho definito colori, font, regole per i social e le applicazioni, da post e locandine a merch e affissioni.",
+        en: "Rebranding proposal for Sineforma, an association that organizes art events. The logo comes from the name: \"sine\" is only an outline, \"forma\" is filled. I defined colors, fonts, social rules and applications, from posts and flyers to merch and outdoor.",
+      },
+    },
+  */
   {
-    slug: "sineforma-rebranding",
+    slug: "personal-branding",
     cat: "brand",
-    img: "img/p-sineforma.jpg",
-    file: "downloads/sineforma-rebranding.pdf",
-    tint: "#1d3a9c",
-    title: { it: "Sineforma — Rebranding", en: "Sineforma — Rebranding" },
+    img: "img/p-personal-branding.jpg",
+    file: "downloads/personal-branding.pdf",
+    tint: "#e5432d",
+    title: { it: "Personal rebranding", en: "Personal rebranding" },
     desc: {
-      it: "Proposta di rebranding per Sineforma, associazione che organizza eventi artistici. Il logo nasce dal nome: \"sine\" è solo contorno, \"forma\" è pieno. Ho definito colori, font, regole per i social e le applicazioni, da post e locandine a merch e affissioni.",
-      en: "Rebranding proposal for Sineforma, an association that organizes art events. The logo comes from the name: \"sine\" is only an outline, \"forma\" is filled. I defined colors, fonts, social rules and applications, from posts and flyers to merch and outdoor.",
+      it: "Il rebranding della mia identità da designer. Il logo parte da un simbolo di due frecce, «crea la tua realtà»: con una barra rossa la seconda diventa una A, e le due A sono le mie iniziali. Colori e font vengono dal modo in cui lavoro.",
+      en: "The rebranding of my identity as a designer. The logo starts from a symbol of two arrows, \"create your own reality\": a red bar turns the second one into an A, and the two A's are my initials. Colors and fonts come from the way I work.",
     },
   },
   {
@@ -288,7 +303,7 @@ export const projects: Project[] = [
     cat: "brand",
     img: "img/p-lostframe.png",
     file: "downloads/lost-frame.pdf",
-    tint: "#6c46f0",
+    tint: "#e5432d",
     title: { it: "Lost Frame", en: "Lost Frame" },
     desc: {
       it: "Sistema visivo cinematografico (palette, tipografia, componenti) applicato a schermate UI chiave e template social riutilizzabili.",
@@ -300,7 +315,7 @@ export const projects: Project[] = [
     cat: "research",
     img: "img/accessibility-1.png",
     file: "downloads/accessibility-audit-1.pdf",
-    tint: "#6c46f0",
+    tint: "#e5432d",
     title: { it: "Accessibility Audit — Pt. 1", en: "Accessibility Audit — Pt. 1" },
     desc: {
       it: "Audit di accessibilità su un e-commerce: barriere chiave identificate e proposte di miglioramento per layout, navigazione e contenuti.",
@@ -312,7 +327,7 @@ export const projects: Project[] = [
     cat: "research",
     img: "img/accessibility-2.png",
     file: "downloads/accessibility-audit-2.pdf",
-    tint: "#4368f2",
+    tint: "#3a3631",
     title: { it: "Accessibility Audit — Pt. 2", en: "Accessibility Audit — Pt. 2" },
     desc: {
       it: "Analisi basata su persona e journey con correzioni concrete per contrasto, struttura e navigazione, per una maggiore inclusività.",
@@ -348,7 +363,7 @@ export const projects: Project[] = [
     cat: "research",
     img: "img/user-test-1.png",
     file: "downloads/user-test-1.pdf",
-    tint: "#5530d6",
+    tint: "#c2351f",
     title: { it: "User Test — Pt. 1", en: "User Test — Pt. 1" },
     desc: {
       it: "Pianificazione di un First Click Test moderato da remoto: obiettivi, utenti target, prototipo e script per valutare le interazioni iniziali.",
@@ -360,7 +375,7 @@ export const projects: Project[] = [
     cat: "research",
     img: "img/user-test-2.png",
     file: "downloads/user-test-2.pdf",
-    tint: "#4368f2",
+    tint: "#3a3631",
     title: { it: "User Test — Pt. 2", en: "User Test — Pt. 2" },
     desc: {
       it: "Analisi delle sessioni remote, problemi di usabilità e pattern di primo click trasformati in miglioramenti prioritizzati.",
@@ -396,7 +411,7 @@ export const projects: Project[] = [
     cat: "uxui",
     img: "img/user-interface-1.png",
     file: "downloads/user-interface-1.pdf",
-    tint: "#6c46f0",
+    tint: "#e5432d",
     title: { it: "User Interface — Pt. 1", en: "User Interface — Pt. 1" },
     desc: {
       it: "UI desktop ad alta fedeltà: dai wireframe a layout accessibili e componenti coerenti.",
@@ -408,7 +423,7 @@ export const projects: Project[] = [
     cat: "uxui",
     img: "img/user-interface-2.png",
     file: "downloads/user-interface-2.pdf",
-    tint: "#5530d6",
+    tint: "#c2351f",
     title: { it: "User Interface — Pt. 2", en: "User Interface — Pt. 2" },
     desc: {
       it: "Design della UI mobile: coerenza cross-device, leggibilità, spaziature e stati di interazione migliorati.",
@@ -420,7 +435,7 @@ export const projects: Project[] = [
     cat: "webdev",
     img: "img/p-webdev.png",
     file: "downloads/html-css-portfolio.pdf",
-    tint: "#d6ff4b",
+    tint: "#3a3631",
     title: { it: "HTML & CSS — Portfolio", en: "HTML & CSS — Portfolio" },
     desc: {
       it: "Il mio portfolio progettato e sviluppato da un layout Figma con HTML, SCSS/Bootstrap e JavaScript, con struttura modulare e responsive.",
