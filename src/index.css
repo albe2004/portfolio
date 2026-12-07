@@ -1,25 +1,66 @@
 @import "tailwindcss";
 
-@theme {
-  --font-sans: "Inter", "Roboto", ui-sans-serif, system-ui, sans-serif;
+/* ---- Font inclusi nel sito (niente Google Fonts) ---- */
+@font-face {
+  font-family: "Archivo";
+  src: url("../node_modules/@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Host Grotesk";
+  src: url("../node_modules/@fontsource-variable/host-grotesk/files/host-grotesk-latin-wght-normal.woff2") format("woff2-variations");
+  font-weight: 300 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Host Grotesk";
+  src: url("../node_modules/@fontsource-variable/host-grotesk/files/host-grotesk-latin-wght-italic.woff2") format("woff2-variations");
+  font-weight: 300 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Mono";
+  src: url("../node_modules/@fontsource/dm-mono/files/dm-mono-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Mono";
+  src: url("../node_modules/@fontsource/dm-mono/files/dm-mono-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
 
-  --color-paper: #f6f6f4;
-  --color-card: #ffffff;
-  --color-ink: #141417;
-  --color-ink-soft: #565660;
-  --color-mist: #a3a3ae;
-  --color-hairline: #e7e7e1;
-  --color-violet: #6c46f0;
-  --color-violet-deep: #5530d6;
-  --color-lavender: #ede7fc;
-  --color-lavender-2: #f3effd;
-  --color-volt: #d6ff4b;
-  --color-electric: #4368f2;
-  --color-sky-tint: #e4eaff;
+@theme {
+  /* ---- Tipografia del brand ---- */
+  --font-sans: "Host Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Archivo", "Host Grotesk", ui-sans-serif, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, monospace;
+
+  /* ---- Colori del brand ----
+     Inchiostro #15120F · Carta #F1ECE3 · Grigio wireframe #A7A29A · Grafite #3A3631 · Rosso redline #E5432D
+     (i nomi tecnici "violet", "volt", "lavender" restano per non toccare tutto il codice) */
+  --color-paper: #f1ece3;      /* Carta: sfondo */
+  --color-card: #faf7f2;       /* Carta chiara: schede */
+  --color-ink: #15120f;        /* Inchiostro: testo e sezioni scure */
+  --color-ink-soft: #3a3631;   /* Grafite: testo secondario */
+  --color-mist: #827c73;       /* Grigio scuro: etichette su chiaro */
+  --color-silver: #a7a29a;     /* Grigio wireframe: testo su scuro */
+  --color-hairline: #ddd5c8;   /* linee sottili */
+  --color-violet: #e5432d;     /* Rosso redline: accento */
+  --color-violet-deep: #c2351f;/* Rosso redline scuro: hover */
+  --color-lavender: #f2ddd4;   /* rosso velato: chip e sfondi tenui */
+  --color-lavender-2: #f6ebe4;
+  --color-volt: #ff6a4d;       /* Rosso redline acceso: accento su fondo scuro */
+  --color-electric: #3a3631;
+  --color-sky-tint: #e9e2d6;
 
   --shadow-card: 0 1px 2px rgba(20, 20, 23, 0.04), 0 8px 24px rgba(20, 20, 23, 0.05);
   --shadow-lift: 0 2px 4px rgba(20, 20, 23, 0.05), 0 20px 48px rgba(20, 20, 23, 0.12);
-  --shadow-violet: 0 16px 40px rgba(108, 70, 240, 0.28);
+  --shadow-violet: 0 16px 40px rgba(229, 67, 45, 0.26);
 
   --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
 
@@ -51,6 +92,12 @@ body {
   overflow-x: hidden;
 }
 
+h1, h2 {
+  font-family: var(--font-display);
+  font-stretch: 112%;
+  letter-spacing: -0.02em;
+}
+
 ::selection {
   background: var(--color-violet);
   color: #fff;
@@ -60,7 +107,7 @@ body {
 ::-webkit-scrollbar { width: 10px; }
 ::-webkit-scrollbar-track { background: var(--color-paper); }
 ::-webkit-scrollbar-thumb {
-  background: #cfcfd6;
+  background: #cbc3b6;
   border-radius: 99px;
   border: 2px solid var(--color-paper);
 }

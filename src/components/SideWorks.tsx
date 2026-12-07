@@ -227,7 +227,7 @@ export default function SideWorks() {
       {/* intestazione */}
       <div className="mx-auto flex max-w-7xl flex-col gap-8 px-6 md:flex-row md:items-end md:justify-between">
         <Reveal>
-          <span className="inline-flex items-center gap-2.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-white/60">
+          <span className="inline-flex items-center gap-2.5 font-mono text-[12px] font-medium uppercase tracking-[0.16em] text-silver">
             <span className="h-2 w-2 rounded-[3px] bg-volt" />
             {it ? "Nel tempo libero" : "On the side"}
           </span>

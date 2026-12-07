@@ -64,20 +64,21 @@ function TiltArt() {
       style={{ rotateX: rx, rotateY: ry, transformPerspective: 1100 }}
       className="relative mx-auto w-full max-w-md will-change-transform lg:max-w-none"
     >
-      <div className="relative overflow-hidden rounded-[32px] bg-[linear-gradient(135deg,#ede7fc_0%,#f3effd_45%,#faf8ff_100%)] p-3 shadow-lift">
+      <div className="relative overflow-hidden rounded-[32px] bg-[linear-gradient(135deg,#e6ded1_0%,#ede7dd_45%,#f6f2ec_100%)] p-3 shadow-lift">
         <Img
           src="img/hero-art.png"
           alt="Abstract violet 3D artwork"
           label="Andrea Alberici — Art Direction"
           priority
-          className="aspect-[4/5] w-full rounded-[22px] object-cover"
+          className="aspect-[4/5] w-full rounded-[22px] object-cover grayscale contrast-[1.08]"
         />
         {/* floating chips */}
         <span className="absolute left-6 top-6 flex items-center gap-2 rounded-full bg-white/85 px-3.5 py-2 text-[11px] font-bold text-ink shadow-card backdrop-blur">
           <span className="h-1.5 w-1.5 rounded-full bg-violet" />
           start2impact — UX/UI & AI
         </span>
-        <span className="absolute bottom-6 left-6 rounded-full bg-ink px-4 py-2.5 text-[11px] font-bold text-paper shadow-lift">
+        <span className="absolute bottom-6 left-6 flex items-center gap-2 rounded-full bg-ink px-4 py-2.5 font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-paper shadow-lift">
+          <span className="h-1.5 w-1.5 rounded-full bg-volt" />
           {S.hero.cardTag}
         </span>
       </div>
@@ -116,7 +117,7 @@ export default function Hero({ onCv }: HeroProps) {
             <span className="flex items-center gap-2 rounded-full border border-hairline bg-white px-3.5 py-2 text-[11px] font-bold uppercase tracking-[0.14em] text-ink">
               <span className="relative flex h-2 w-2">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-volt opacity-80" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-[#9ecb1f]" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-violet" />
               </span>
               {S.hero.availability}
             </span>
@@ -126,7 +127,7 @@ export default function Hero({ onCv }: HeroProps) {
           </motion.div>
 
           {/* headline */}
-          <h1 className="text-[clamp(3.6rem,12.5vw,9rem)] leading-[0.94] tracking-[-0.045em]">
+          <h1 className="text-[clamp(3.2rem,11vw,7.4rem)] lg:text-[clamp(4rem,8.4vw,7.4rem)] leading-[0.94] tracking-[-0.045em]">
             <TitleWord word={S.hero.titleA} baseDelay={0.35} />
             <span className="flex items-center gap-4 md:gap-6">
               <TitleWord word={S.hero.titleB} outline baseDelay={0.55} />

@@ -44,7 +44,7 @@ function Card({ p, index }: { p: Project; index: number }) {
       </a>
 
       <div className="flex flex-1 flex-col p-5 md:p-6">
-        <span className="mb-2 text-[10px] font-bold uppercase tracking-[0.18em]" style={{ color: p.tint === "#d6ff4b" ? "#7c9b10" : p.tint }}>
+        <span className="mb-2 text-[10px] font-bold uppercase tracking-[0.18em]" style={{ color: p.tint }}>
           {S.projects.filters[p.cat]}
         </span>
         <h3 className="text-lg font-bold leading-snug tracking-tight text-ink">{p.title[lang]}</h3>

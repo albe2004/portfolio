@@ -32,11 +32,11 @@ export default function Img({
       <div
         role="img"
         aria-label={alt}
-        className={`flex items-center justify-center bg-[linear-gradient(135deg,#ede7fc_0%,#e4eaff_55%,#f6f6f4_100%)] ${className} ${fallbackClassName}`}
+        className={`flex items-center justify-center bg-[linear-gradient(135deg,#ece5da_0%,#e4dccf_55%,#f1ece3_100%)] ${className} ${fallbackClassName}`}
       >
         <div className="flex flex-col items-center gap-3 px-6 text-center">
           <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-violet text-white">
-            <Logo className="h-5 w-auto" />
+            <Logo className="h-5 w-auto" accent={false} />
           </span>
           <span className="max-w-[16rem] text-[11px] font-bold uppercase tracking-[0.18em] text-violet">
             {label ?? alt}
