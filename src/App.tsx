@@ -17,7 +17,7 @@ function ScrollProgress() {
   const scaleX = useSpring(scrollYProgress, { stiffness: 90, damping: 24, mass: 0.4 });
   return (
     <motion.div
-      className="fixed inset-x-0 top-0 z-[80] h-[3px] origin-left bg-gradient-to-r from-violet via-violet-deep to-volt"
+      className="fixed inset-x-0 top-0 z-[80] h-[3px] origin-left bg-gradient-to-r from-violet via-violet-deep to-ink"
       style={{ scaleX }}
     />
   );
