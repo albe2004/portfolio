@@ -19,11 +19,15 @@ function Card({ p, index }: { p: Project; index: number }) {
       transition={{ duration: 0.65, ease: EASE }}
       className="group flex flex-col overflow-hidden rounded-[28px] border border-hairline bg-white shadow-card transition-shadow duration-500 hover:shadow-lift"
     >
-      <a href={p.file} download className="block" aria-label={`${p.title[lang]} — PDF`}>
+      {/* la copertina scarica lo stesso PDF del link sotto: la tolgo dalla tastiera
+          e dagli screen reader per non ripetere due volte lo stesso comando */}
+      <a href={p.file} download className="block" tabIndex={-1} aria-hidden="true">
         <div className="relative aspect-[4/3] overflow-hidden">
           <Img
             src={p.img}
-            alt={p.title[lang]}
+            alt=""
+            width={900}
+            height={506}
             label={p.title[lang]}
             className="h-full w-full object-cover transition-transform duration-700 [transition-timing-function:cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.06]"
           />
@@ -44,7 +48,9 @@ function Card({ p, index }: { p: Project; index: number }) {
       </a>
 
       <div className="flex flex-1 flex-col p-5 md:p-6">
-        <span className="mb-2 text-[10px] font-bold uppercase tracking-[0.18em]" style={{ color: p.tint }}>
+        {/* il colore del progetto resta nel pallino; il testo usa la grafite per essere leggibile */}
+        <span className="mb-2 flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-ink-soft">
+          <span className="h-2 w-2 shrink-0 rounded-full" style={{ background: p.tint }} />
           {S.projects.filters[p.cat]}
         </span>
         <h3 className="text-lg font-bold leading-snug tracking-tight text-ink">{p.title[lang]}</h3>
@@ -54,6 +60,7 @@ function Card({ p, index }: { p: Project; index: number }) {
           <a
             href={p.file}
             download
+            aria-label={`${S.projects.download}: ${p.title[lang]}`}
             className="group/dl inline-flex items-center gap-2 text-[13px] font-bold text-ink transition-colors hover:text-violet"
           >
             <span className="flex h-8 w-8 items-center justify-center rounded-full border border-hairline transition-all duration-300 group-hover/dl:border-violet group-hover/dl:bg-violet">

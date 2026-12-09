@@ -10,6 +10,12 @@ interface ImgProps {
   /** classe extra solo per il fallback */
   fallbackClassName?: string;
   priority?: boolean;
+  /** dimensioni reali del file: evitano salti di layout mentre carica */
+  width?: number;
+  height?: number;
+  /** versioni a più larghezze, es. "img/a-600.webp 600w, img/a.webp 1000w" */
+  srcSet?: string;
+  sizes?: string;
 }
 
 /**
@@ -24,6 +30,10 @@ export default function Img({
   label,
   fallbackClassName = "",
   priority,
+  width,
+  height,
+  srcSet,
+  sizes,
 }: ImgProps) {
   const [failed, setFailed] = useState(false);
 
@@ -49,9 +59,15 @@ export default function Img({
   return (
     <img
       src={src}
+      srcSet={srcSet}
+      sizes={sizes}
       alt={alt}
       className={className}
+      width={width}
+      height={height}
       loading={priority ? "eager" : "lazy"}
+      decoding="async"
+      fetchPriority={priority ? "high" : "auto"}
       draggable={false}
       onError={() => setFailed(true)}
     />

@@ -238,7 +238,7 @@ export const projects: Project[] = [
   {
     slug: "sunnee-branding",
     cat: "brand",
-    img: "img/p-sunnee.png",
+    img: "img/p-sunnee.webp",
     file: "downloads/sunnee-brand-identity.pdf",
     tint: "#f2b63c",
     title: { it: "Sunnee — Identità visiva", en: "Sunnee — Brand Identity" },
@@ -250,7 +250,7 @@ export const projects: Project[] = [
   {
     slug: "barilla-rebrand",
     cat: "brand",
-    img: "img/p-barilla.png",
+    img: "img/p-barilla.webp",
     file: "downloads/barilla-rebrand-visual-identity-ux.pdf",
     tint: "#3a3631",
     title: { it: "Barilla Rebrand — Visual Identity & UX", en: "Barilla Rebrand — Visual Identity & UX" },
@@ -264,7 +264,7 @@ export const projects: Project[] = [
     {
       slug: "sineforma-rebranding",
       cat: "brand",
-      img: "img/p-sineforma.jpg",
+      img: "img/p-sineforma.webp",
       file: "downloads/sineforma-rebranding.pdf",
       tint: "#1d3a9c",
       title: { it: "Sineforma — Rebranding", en: "Sineforma — Rebranding" },
@@ -277,7 +277,7 @@ export const projects: Project[] = [
   {
     slug: "personal-branding",
     cat: "brand",
-    img: "img/p-personal-branding.jpg",
+    img: "img/p-personal-branding.webp",
     file: "downloads/personal-branding.pdf",
     tint: "#e5432d",
     title: { it: "Personal rebranding", en: "Personal rebranding" },
@@ -289,7 +289,7 @@ export const projects: Project[] = [
   {
     slug: "lifestyle-archive",
     cat: "brand",
-    img: "img/p-archive.png",
+    img: "img/p-archive.webp",
     file: "downloads/lifestyle-archive.pdf",
     tint: "#b08968",
     title: { it: "Lifestyle Archive", en: "Lifestyle Archive" },
@@ -301,7 +301,7 @@ export const projects: Project[] = [
   {
     slug: "lost-frame",
     cat: "brand",
-    img: "img/p-lostframe.png",
+    img: "img/p-lostframe.webp",
     file: "downloads/lost-frame.pdf",
     tint: "#e5432d",
     title: { it: "Lost Frame", en: "Lost Frame" },
@@ -313,7 +313,7 @@ export const projects: Project[] = [
   {
     slug: "accessibility-1",
     cat: "research",
-    img: "img/accessibility-1.png",
+    img: "img/accessibility-1.webp",
     file: "downloads/accessibility-audit-1.pdf",
     tint: "#e5432d",
     title: { it: "Accessibility Audit — Pt. 1", en: "Accessibility Audit — Pt. 1" },
@@ -325,7 +325,7 @@ export const projects: Project[] = [
   {
     slug: "accessibility-2",
     cat: "research",
-    img: "img/accessibility-2.png",
+    img: "img/accessibility-2.webp",
     file: "downloads/accessibility-audit-2.pdf",
     tint: "#3a3631",
     title: { it: "Accessibility Audit — Pt. 2", en: "Accessibility Audit — Pt. 2" },
@@ -337,7 +337,7 @@ export const projects: Project[] = [
   {
     slug: "discovery-1",
     cat: "research",
-    img: "img/discovery-1.png",
+    img: "img/discovery-1.webp",
     file: "downloads/discovery-1.pdf",
     tint: "#7a5cf0",
     title: { it: "Discovery — Pt. 1", en: "Discovery — Pt. 1" },
@@ -349,7 +349,7 @@ export const projects: Project[] = [
   {
     slug: "discovery-2",
     cat: "research",
-    img: "img/discovery-2.png",
+    img: "img/discovery-2.webp",
     file: "downloads/discovery-2.pdf",
     tint: "#9a6ee8",
     title: { it: "Discovery — Pt. 2", en: "Discovery — Pt. 2" },
@@ -361,7 +361,7 @@ export const projects: Project[] = [
   {
     slug: "user-test-1",
     cat: "research",
-    img: "img/user-test-1.png",
+    img: "img/user-test-1.webp",
     file: "downloads/user-test-1.pdf",
     tint: "#c2351f",
     title: { it: "User Test — Pt. 1", en: "User Test — Pt. 1" },
@@ -373,7 +373,7 @@ export const projects: Project[] = [
   {
     slug: "user-test-2",
     cat: "research",
-    img: "img/user-test-2.png",
+    img: "img/user-test-2.webp",
     file: "downloads/user-test-2.pdf",
     tint: "#3a3631",
     title: { it: "User Test — Pt. 2", en: "User Test — Pt. 2" },
@@ -385,7 +385,7 @@ export const projects: Project[] = [
   {
     slug: "wireframing-1",
     cat: "uxui",
-    img: "img/wireframing-1.png",
+    img: "img/wireframing-1.webp",
     file: "downloads/wireframing-1.pdf",
     tint: "#8b8b96",
     title: { it: "Wireframing — Pt. 1", en: "Wireframing — Pt. 1" },
@@ -397,7 +397,7 @@ export const projects: Project[] = [
   {
     slug: "wireframing-2",
     cat: "uxui",
-    img: "img/wireframing-2.png",
+    img: "img/wireframing-2.webp",
     file: "downloads/wireframing-2.pdf",
     tint: "#a3a3ae",
     title: { it: "Wireframing — Pt. 2", en: "Wireframing — Pt. 2" },
@@ -409,7 +409,7 @@ export const projects: Project[] = [
   {
     slug: "user-interface-1",
     cat: "uxui",
-    img: "img/user-interface-1.png",
+    img: "img/user-interface-1.webp",
     file: "downloads/user-interface-1.pdf",
     tint: "#e5432d",
     title: { it: "User Interface — Pt. 1", en: "User Interface — Pt. 1" },
@@ -421,7 +421,7 @@ export const projects: Project[] = [
   {
     slug: "user-interface-2",
     cat: "uxui",
-    img: "img/user-interface-2.png",
+    img: "img/user-interface-2.webp",
     file: "downloads/user-interface-2.pdf",
     tint: "#c2351f",
     title: { it: "User Interface — Pt. 2", en: "User Interface — Pt. 2" },
@@ -433,7 +433,7 @@ export const projects: Project[] = [
   {
     slug: "html-css-portfolio",
     cat: "webdev",
-    img: "img/p-webdev.png",
+    img: "img/p-webdev.webp",
     file: "downloads/html-css-portfolio.pdf",
     tint: "#3a3631",
     title: { it: "HTML & CSS — Portfolio", en: "HTML & CSS — Portfolio" },
@@ -445,7 +445,7 @@ export const projects: Project[] = [
   {
     slug: "copywriting-vestito-verde",
     cat: "copy",
-    img: "img/p-copy.png",
+    img: "img/p-copy.webp",
     file: "downloads/copywriting-vestito-verde.pdf",
     tint: "#4a7c59",
     title: { it: "Copywriting — Il Vestito Verde", en: "Copywriting — Il Vestito Verde" },

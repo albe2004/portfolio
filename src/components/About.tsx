@@ -53,7 +53,7 @@ export default function About() {
                 {interests.map((i, k) => (
                   <span
                     key={i}
-                    className="rounded-full bg-lavender px-4 py-2 text-xs font-bold text-violet transition-colors duration-300 hover:bg-violet hover:text-white"
+                    className="rounded-full bg-lavender px-4 py-2 text-xs font-bold text-violet-text transition-colors duration-300 hover:bg-violet hover:text-white"
                     style={{ transitionDelay: `${k * 15}ms` }}
                   >
                     {i}

@@ -47,11 +47,12 @@
   --color-card: #faf7f2;       /* Carta chiara: schede */
   --color-ink: #15120f;        /* Inchiostro: testo e sezioni scure */
   --color-ink-soft: #3a3631;   /* Grafite: testo secondario */
-  --color-mist: #827c73;       /* Grigio scuro: etichette su chiaro */
+  --color-mist: #66605a;       /* Grigio scuro: etichette su chiaro (scurito per il contrasto AA) */
   --color-silver: #a7a29a;     /* Grigio wireframe: testo su scuro */
   --color-hairline: #ddd5c8;   /* linee sottili */
   --color-violet: #e5432d;     /* Rosso redline: accento */
   --color-violet-deep: #c2351f;/* Rosso redline scuro: hover */
+  --color-violet-text: #a72d1a;/* Rosso per testo piccolo su sfondi chiari (contrasto AA) */
   --color-lavender: #f2ddd4;   /* rosso velato: chip e sfondi tenui */
   --color-lavender-2: #f6ebe4;
   --color-volt: #ff6a4d;       /* Rosso redline acceso: accento su fondo scuro */
