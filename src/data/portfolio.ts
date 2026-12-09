@@ -12,7 +12,7 @@ export type Lang = "it" | "en";
 export const contact = {
   github: "https://github.com/albe2004",
   linkedin: "https://www.linkedin.com/in/andrea-alberici-595816347/",
-  instagram: "https://www.instagram.com/andre.alberici/",
+  instagram: "https://www.instagram.com/aa.styling/",
   email: "", // es. "ciao@andreaalberici.it" — lascia vuoto per nasconderla
 };
 
