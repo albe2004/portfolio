@@ -116,6 +116,7 @@ export default function Nav({ onCv }: NavProps) {
             {/* CV download */}
             <button
               onClick={onCv}
+              aria-label={S.nav.cv}
               className="group flex items-center gap-2 rounded-full bg-violet px-4 py-2.5 text-[13px] font-bold text-white shadow-violet transition-all duration-300 hover:bg-violet-deep hover:shadow-lift"
             >
               <Download className="h-4 w-4 transition-transform duration-300 group-hover:translate-y-0.5" />

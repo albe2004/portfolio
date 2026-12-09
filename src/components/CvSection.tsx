@@ -64,7 +64,7 @@ export default function CvSection({ onCv }: CvSectionProps) {
                       <div>
                         <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
                           <h4 className="text-[17px] font-bold tracking-tight text-ink">{e.org}</h4>
-                          <span className="rounded-full bg-lavender px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide text-violet">
+                          <span className="rounded-full bg-lavender px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide text-violet-text">
                             {e.role[lang]}
                           </span>
                         </div>
