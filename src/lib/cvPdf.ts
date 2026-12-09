@@ -81,7 +81,7 @@ export function downloadCvPdf(lang: Lang) {
     doc.setTextColor(MIST.r, MIST.g, MIST.b);
     doc.text(
       clean(
-        `github.com/albe2004   |   linkedin.com/in/andrea-alberici-595816347   |   instagram.com/aa.styling   |   albe2004.github.io`
+        `github.com/albe2004   |   linkedin.com/in/andrea-alberici-595816347   |   instagram.com/andre.alberici   |   albe2004.github.io`
       ),
       M,
       292
